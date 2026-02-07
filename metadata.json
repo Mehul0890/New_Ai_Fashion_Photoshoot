@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Fashion Photoshoot Studio",
+  "description": "An AI tool that takes an input clothing image and renders it worn by a selected model type (Women, Men, Kids) with professional photoshoot variations. Supports optional custom model upload.",
+  "requestFramePermissions": []
+}

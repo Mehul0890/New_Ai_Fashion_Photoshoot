@@ -1,0 +1,2 @@
+- [x] Update vite.config.ts to remove loadEnv and define blocks, keeping standard Vite + React config
+- [x] Update hooks/useImageGeneration.ts to use import.meta.env.VITE_GEMINI_API_KEY instead of process.env.API_KEY
